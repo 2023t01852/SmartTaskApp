@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#07C9F9"
+    android:padding="20dp">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/aboutImageCard"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        app:cardCornerRadius="90dp"
+        app:cardElevation="0dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/my_profile"
+            android:scaleType="centerCrop" />
+
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/nameLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/aboutImageCard"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:text="Name : J.J.Banu"
+        android:textColor="#7A1F1F"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/studentNoLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/nameLabel"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="15dp"
+        android:text="Student No : 2023t01852"
+        android:textColor="#0000FF"
+        android:textSize="22sp" />
+
+    <TextView
+        android:id="@+id/statementTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/studentNoLabel"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="15dp"
+        android:text="Personal Statement :"
+        android:textColor="#7A1F1F"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/statementText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/statementTitle"
+        android:layout_marginTop="5dp"
+        android:gravity="center"
+        android:text="I am a student developer interested in Mobile app development. SmartTask is designed to help users manage their activities efficiently and stay organized."
+        android:textColor="#7A1F1F"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/versionLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/statementText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:text="Release version : 1.0.0"
+        android:textColor="#808080"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnExit"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="30dp"
+        android:backgroundTint="#D9D9D9"
+        android:text="Exit"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        app:cornerRadius="30dp"
+        android:background="@drawable/input_bg"/>
+
+</RelativeLayout>
